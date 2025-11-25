@@ -99,7 +99,6 @@ D:\Programming\C#Projects\DotNetProjects\Calculator.Net\Calculator\Calculator\ob
 D:\Programming\C#Projects\DotNetProjects\Calculator.Net\Calculator\Calculator\obj\Debug\net9.0\scopedcss\Components\Layout\NavMenu.razor.rz.scp.css
 D:\Programming\C#Projects\DotNetProjects\Calculator.Net\Calculator\Calculator\obj\Debug\net9.0\scopedcss\bundle\Calculator.styles.css
 D:\Programming\C#Projects\DotNetProjects\Calculator.Net\Calculator\Calculator\obj\Debug\net9.0\scopedcss\projectbundle\Calculator.bundle.scp.css
-D:\Programming\C#Projects\DotNetProjects\Calculator.Net\Calculator\Calculator\obj\Debug\net9.0\compressed\rvyu0zqxst-khy4lop6wu.gz
 D:\Programming\C#Projects\DotNetProjects\Calculator.Net\Calculator\Calculator\obj\Debug\net9.0\compressed\gmqblmc9oa-t1cqhe9u97.gz
 D:\Programming\C#Projects\DotNetProjects\Calculator.Net\Calculator\Calculator\obj\Debug\net9.0\compressed\p8vxxjs4rm-c2jlpeoesf.gz
 D:\Programming\C#Projects\DotNetProjects\Calculator.Net\Calculator\Calculator\obj\Debug\net9.0\compressed\i4j7msaq5a-sejl45xvog.gz
@@ -144,8 +143,6 @@ D:\Programming\C#Projects\DotNetProjects\Calculator.Net\Calculator\Calculator\ob
 D:\Programming\C#Projects\DotNetProjects\Calculator.Net\Calculator\Calculator\obj\Debug\net9.0\compressed\qwd30ov06s-h1s4sie4z3.gz
 D:\Programming\C#Projects\DotNetProjects\Calculator.Net\Calculator\Calculator\obj\Debug\net9.0\compressed\74brk9ct0o-4d85u1mtcx.gz
 D:\Programming\C#Projects\DotNetProjects\Calculator.Net\Calculator\Calculator\obj\Debug\net9.0\compressed\mkdkstsjq0-0j3bgjxly4.gz
-D:\Programming\C#Projects\DotNetProjects\Calculator.Net\Calculator\Calculator\obj\Debug\net9.0\compressed\jbwx5bcigc-73tc0nw9nl.gz
-D:\Programming\C#Projects\DotNetProjects\Calculator.Net\Calculator\Calculator\obj\Debug\net9.0\compressed\6ds2epm1y5-73tc0nw9nl.gz
 D:\Programming\C#Projects\DotNetProjects\Calculator.Net\Calculator\Calculator\obj\Debug\net9.0\staticwebassets.build.json
 D:\Programming\C#Projects\DotNetProjects\Calculator.Net\Calculator\Calculator\obj\Debug\net9.0\staticwebassets.build.json.cache
 D:\Programming\C#Projects\DotNetProjects\Calculator.Net\Calculator\Calculator\obj\Debug\net9.0\staticwebassets.development.json
@@ -155,3 +152,6 @@ D:\Programming\C#Projects\DotNetProjects\Calculator.Net\Calculator\Calculator\ob
 D:\Programming\C#Projects\DotNetProjects\Calculator.Net\Calculator\Calculator\obj\Debug\net9.0\Calculator.pdb
 D:\Programming\C#Projects\DotNetProjects\Calculator.Net\Calculator\Calculator\obj\Debug\net9.0\Calculator.genruntimeconfig.cache
 D:\Programming\C#Projects\DotNetProjects\Calculator.Net\Calculator\Calculator\obj\Debug\net9.0\ref\Calculator.dll
+D:\Programming\C#Projects\DotNetProjects\Calculator.Net\Calculator\Calculator\obj\Debug\net9.0\compressed\rvyu0zqxst-z6z9pz4jo9.gz
+D:\Programming\C#Projects\DotNetProjects\Calculator.Net\Calculator\Calculator\obj\Debug\net9.0\compressed\jbwx5bcigc-73tc0nw9nl.gz
+D:\Programming\C#Projects\DotNetProjects\Calculator.Net\Calculator\Calculator\obj\Debug\net9.0\compressed\6ds2epm1y5-73tc0nw9nl.gz

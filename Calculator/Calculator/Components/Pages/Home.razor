@@ -1,7 +1,159 @@
 ﻿@page "/"
-
+@rendermode InteractiveServer
+@inject Microsoft.JSInterop.IJSRuntime JS
 <PageTitle>Home</PageTitle>
 
-<h1>Hello, world!</h1>
+<style>
+h1 { color: white; }
+.buttons-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+.stack {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+.display{
+    width: 260px;
+    height: 50px;
+    background-color: #333;
+    color: white;
+    border: 2px solid #555;
+    font-size: 20px;
+    text-align: right;
+    padding: 10px;
+    margin-bottom: 16px;
+    border-radius: 4px;
+}
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 50px);
+    grid-auto-rows: 50px;
+    gap: 8px;
+    justify-content: center;
+}
+.buttons button {
+  width: 50px;
+  height: 50px;
+  margin: 5px;
+  font-size: 16px;
+}
+.operation-btn {
+  background-color: #ff9500;
+  color: white;
+}
+.equals-btn {
+  background-color: #ff9500;
+  color: white;
+  grid-column: span 1;
+}
+</style>
 
-Welcome to your new app.
+<div class="buttons-container">
+    <div class="flex-column-reverse">
+        <h1>Calculator</h1>
+
+        <div class="display">@displayValue</div>
+
+        <div class="buttons">
+            <button @onclick="() => OnButtonClick(7)">7</button>
+            <button @onclick="() => OnButtonClick(8)">8</button>
+            <button @onclick="() => OnButtonClick(9)">9</button>
+            <button class="operation-btn" @onclick="() => OnOperationClick('÷')">÷</button>
+
+            <button @onclick="() => OnButtonClick(4)">4</button>
+            <button @onclick="() => OnButtonClick(5)">5</button>
+            <button @onclick="() => OnButtonClick(6)">6</button>
+            <button class="operation-btn" @onclick="() => OnOperationClick('×')">×</button>
+
+            <button @onclick="() => OnButtonClick(1)">1</button>
+            <button @onclick="() => OnButtonClick(2)">2</button>
+            <button @onclick="() => OnButtonClick(3)">3</button>
+            <button class="operation-btn" @onclick="() => OnOperationClick('-')">-</button>
+
+            <button @onclick="() => OnButtonClick(0)" style="grid-column: span 2;">0</button>
+            <button class="operation-btn" @onclick="() => OnOperationClick('+')">+</button>
+
+            <button class="equals-btn" @onclick="OnEqualsClick">=</button>
+        </div>
+    </div>
+</div>
+
+@code {
+    private string displayValue = "0";
+    private double firstNumber = 0;
+    private string operation = "";
+    private bool waitingForOperand = false;
+
+    private void OnButtonClick(int number)
+    {
+        if (waitingForOperand)
+        {
+            displayValue = number.ToString();
+            waitingForOperand = false;
+        }
+        else if (displayValue == "0")
+        {
+            displayValue = number.ToString();
+        }
+        else
+        {
+            displayValue += number.ToString();
+        }
+
+        Console.WriteLine($"Button {number} clicked, Display: {displayValue}");
+    }
+
+    private void OnOperationClick(char op)
+    {
+        if (!waitingForOperand)
+        {
+            firstNumber = double.Parse(displayValue);
+            operation = op.ToString();
+            waitingForOperand = true;
+
+            Console.WriteLine($"Operation {op} selected, First number: {firstNumber}");
+        }
+    }
+
+    private void OnEqualsClick()
+    {
+        if (!string.IsNullOrEmpty(operation) && !waitingForOperand)
+        {
+            double secondNumber = double.Parse(displayValue);
+            double result = 0;
+
+            switch (operation)
+            {
+                case "+":
+                    result = firstNumber + secondNumber;
+                    break;
+                case "-":
+                    result = firstNumber - secondNumber;
+                    break;
+                case "×":
+                    result = firstNumber * secondNumber;
+                    break;
+                case "÷":
+                    if (secondNumber != 0)
+                        result = firstNumber / secondNumber;
+                    else
+                    {
+                        displayValue = "Error";
+                        return;
+                    }
+                    break;
+            }
+
+            displayValue = result.ToString();
+            operation = "";
+            waitingForOperand = true;
+
+            Console.WriteLine($"Calculation: {firstNumber} {operation} {secondNumber} = {result}");
+        }
+    }
+}
